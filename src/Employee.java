@@ -33,4 +33,17 @@ public class Employee {
     public double getSalary() {
         return salary;
     }
+
+    @Override
+    public boolean equals(Object otherObject) {
+
+        if (this == otherObject) return true;
+
+        if (otherObject == null) return false;
+
+        if (getClass() != otherObject.getClass()) return false;
+
+        Employee other = (Employee) otherObject;
+        return nationalID == other.nationalID;
+    }
 }
