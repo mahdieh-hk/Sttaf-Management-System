@@ -1,3 +1,5 @@
+import java.util.Objects;
+
 public class Employee {
 
     private String name;
@@ -45,5 +47,10 @@ public class Employee {
 
         Employee other = (Employee) otherObject;
         return nationalID == other.nationalID;
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(nationalID);
     }
 }
