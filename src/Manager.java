@@ -4,14 +4,20 @@ public class Manager extends Employee {
 
     private final double managementBounds;
     private ArrayList<Employee> teamMembers;
+    private double budget;
 
-    public Manager(String name, int nationalID, double salary, double managementBounds) {
+    public Manager(String name, int nationalID, double salary, double managementBounds, double budget) {
         super(name, nationalID, salary);
         this.managementBounds = managementBounds;
+        this.budget = budget;
     }
 
     public void setTeamMembers(String name, int nationalID, double salary) {
         teamMembers.add(new Employee(name, nationalID, salary));
+    }
+
+    public void setBudget(double budget) {
+        this.budget = budget;
     }
 
     public double getManagementBounds() {
@@ -22,5 +28,7 @@ public class Manager extends Employee {
         return teamMembers;
     }
 
-    
+    public double getBudget() {
+        return budget;
+    }
 }
