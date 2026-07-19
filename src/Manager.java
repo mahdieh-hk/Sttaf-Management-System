@@ -31,4 +31,9 @@ public class Manager extends Employee {
     public double getBudget() {
         return budget;
     }
+
+    @Override
+    public double getSalary() {
+        return super.getSalary() + managementBounds + (budget * 20) / 100;
+    }
 }
