@@ -53,4 +53,9 @@ public class Employee {
     public int hashCode() {
         return Objects.hash(nationalID);
     }
+
+    @Override
+    public String toString() {
+        return getClass().getName() + "[name = " + name + ", national ID = " + nationalID + ", salary = " + salary + "]";
+    }
 }
