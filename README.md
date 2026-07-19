@@ -1,4 +1,4 @@
-# Sttaf Management System
+# Staff Management System
 
 A console-based Student Management System developed in Java as a comprehensive Object-Oriented Programming (OOP) project.
 
