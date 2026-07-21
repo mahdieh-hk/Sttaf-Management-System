@@ -24,4 +24,9 @@ public class Developer extends Employee{
     public double getSalary() {
         return super.getSalary() +  codingBounds;
     }
+
+    @Override
+    public String toString() {
+        return super.toString() + "[primary programmig language = " + primaryProgrammingLanguage + "]";
+    }
 }
