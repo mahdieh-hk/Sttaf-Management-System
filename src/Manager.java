@@ -39,6 +39,6 @@ public class Manager extends Employee {
 
     @Override
     public String toString() {
-        return super.toString() + getTeamMembers();
+        return super.toString() + ", Team Members = " + getTeamMembers();
     }
 }
