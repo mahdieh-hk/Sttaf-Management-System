@@ -2,7 +2,7 @@ import java.util.ArrayList;
 
 public class Company {
 
-    private ArrayList<Employee> employeesList;
+    private ArrayList<Employee> employeesList = new ArrayList<>();
 
     public void addEmployee(Employee employee) {
         employeesList.add(employee);
