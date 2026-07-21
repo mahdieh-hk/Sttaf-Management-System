@@ -3,7 +3,7 @@ import java.util.ArrayList;
 public class Manager extends Employee {
 
     private final double managementBounds;
-    private ArrayList<Employee> teamMembers;
+    private ArrayList<Employee> teamMembers = new ArrayList<>();
     private double budget;
 
     public Manager(String name, int nationalID, double salary, double managementBounds, double budget) {
