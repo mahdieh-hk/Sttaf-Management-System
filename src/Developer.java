@@ -1,7 +1,7 @@
 public class Developer extends Employee{
 
     private String primaryProgrammingLanguage;
-    private double codingBounds;
+    private double codingBonus;
 
     public Developer(String name, int nationalID, double salary, String primaryProgrammingLanguage) {
         super(name, nationalID, salary);
@@ -12,8 +12,8 @@ public class Developer extends Employee{
         this.primaryProgrammingLanguage = primaryProgrammingLanguage;
     }
 
-    public void setCodingBounds(double codingBounds) {
-        this.codingBounds = codingBounds;
+    public void setCodingBonus(double codingBonus) {
+        this.codingBonus = codingBonus;
     }
 
     public String getPrimaryProgrammingLanguage() {
@@ -22,7 +22,7 @@ public class Developer extends Employee{
 
     @Override
     public double getSalary() {
-        return super.getSalary() +  codingBounds;
+        return super.getSalary() + codingBonus;
     }
 
     @Override
