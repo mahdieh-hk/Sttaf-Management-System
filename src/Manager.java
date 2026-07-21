@@ -12,8 +12,8 @@ public class Manager extends Employee {
         this.budget = budget;
     }
 
-    public void setTeamMembers(String name, int nationalID, double salary) {
-        teamMembers.add(new Employee(name, nationalID, salary));
+    public void setTeamMembers(Employee employee) {
+        teamMembers.add(employee);
     }
 
     public void setBudget(double budget) {
