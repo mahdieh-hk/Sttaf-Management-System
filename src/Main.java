@@ -14,6 +14,11 @@ public class Main {
         company.addEmployee(devE);
         company.addEmployee(manE);
 
+        manager.setTeamMembers(developer);
+        manager.setTeamMembers(devE);
+
         company.printPayroll();
+
+        company.findEmployee(4);
     }
 }
