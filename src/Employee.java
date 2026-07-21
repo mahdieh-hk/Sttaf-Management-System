@@ -56,6 +56,6 @@ public class Employee {
 
     @Override
     public String toString() {
-        return getClass().getName() + "[name = " + name + ", national ID = " + nationalID + ", salary = " + salary + "]";
+        return getClass().getName() + "[name = " + name + ", national ID = " + nationalID + ", salary = " + getSalary() + "]";
     }
 }
